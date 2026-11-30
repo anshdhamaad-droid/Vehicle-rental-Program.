@@ -15,7 +15,6 @@ html {
 }
 
 
-/* NAVIGATION HEADER */
 
 header {
     background-color: #10284c;
@@ -29,7 +28,6 @@ nav {
     align-items: center;
 }
 
-/* NAVIGATION LINKS */
 
 .nav-links {
     display: flex;
@@ -49,7 +47,6 @@ nav a:hover {
     color: #60a5fa;
 }
 
-/* LOGO */
 
 .logo {
     font-size: 27px;
@@ -64,7 +61,6 @@ nav a:hover {
 
 
 
-/* HERO */
 .hero {
     padding: 50px 5%;
     text-align: center;
@@ -85,7 +81,6 @@ nav a:hover {
 }
 
 
-/* WHY CHOOSE */
 .features {
     padding: 60px 8%;
     text-align: center;
@@ -121,7 +116,6 @@ nav a:hover {
 }
 
 
-/* POPULAR VEHICLES */
 
 .vehicles {
     padding: 60px 8%;
@@ -180,8 +174,6 @@ nav a:hover {
 }
 
 
-/* FOOTER */
-
 .footer {
     background-color: #10284c;
     color: white;
@@ -219,7 +211,6 @@ nav a:hover {
     line-height: 1.5;
 }
 
-/* BOOKING PAGE */
 
 .booking-form {
     background-color: white;
@@ -268,7 +259,6 @@ nav a:hover {
 }
 
 
-/* SPECIAL OFFERS */
 
 .offers {
     background-color: #10284c;
@@ -300,7 +290,6 @@ nav a:hover {
 }
 
 
-/* RESPONSIVE DESIGN */
 
 @media (max-width: 768px) {
 
@@ -354,7 +343,6 @@ nav a:hover {
 #trip-details p {
     margin-bottom: 10px;
 }
-/* BOOKING DETAILS SECTION */
 
 .booking-details {
     background-color: #eef4ff;
@@ -368,7 +356,6 @@ nav a:hover {
     color: #10284c;
 }
 
-/* BOOKING TABLE */
 
 .booking-table {
     width: 100%;
@@ -391,7 +378,6 @@ nav a:hover {
     width: 40%;
 }
 
-/* CLEAR BOOKING BUTTON */
 
 #clear-booking {
     background-color: #dc2626;
