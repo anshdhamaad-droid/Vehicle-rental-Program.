@@ -30,7 +30,6 @@ if (bookingForm) {
     const dropoffDate = bookingParams.get("dropoff");
 
 
-    // Find the journey details section
 
     const tripDetails = document.getElementById("trip-details");
 
@@ -46,7 +45,6 @@ if (bookingForm) {
 
 })();
 
-// STEP 5: SELECT A VEHICLE
 
 const vehicleButtons = document.querySelectorAll(".select-vehicle");
 
@@ -54,7 +52,7 @@ vehicleButtons.forEach(function(button) {
 
     button.addEventListener("click", function() {
 
-        // Get journey details from the URL
+       
 
         const params = new URLSearchParams(window.location.search);
 
@@ -63,7 +61,7 @@ vehicleButtons.forEach(function(button) {
         const dropoff = params.get("dropoff");
 
 
-        // Get vehicle details from the button
+        
 
         const vehicleName = button.dataset.name;
 
@@ -72,7 +70,7 @@ vehicleButtons.forEach(function(button) {
         const pricePerDay = Number(button.dataset.price);
 
 
-        // Calculate rental days
+        
 
         const pickupDate = new Date(pickup + "T00:00:00");
 
@@ -83,13 +81,12 @@ vehicleButtons.forEach(function(button) {
         );
 
 
-        // Calculate total price
+
 
         const totalPrice = rentalDays * pricePerDay;
 
 
-        // Create booking object
-
+   
         const booking = {
 
             vehicleName: vehicleName,
@@ -111,12 +108,10 @@ vehicleButtons.forEach(function(button) {
         };
 
 
-        // Save booking information
 
         localStorage.setItem("rideEaseBooking", JSON.stringify(booking));
 
 
-        // Return to main page
 
         window.location.href = "mainpage.html";
 
@@ -124,13 +119,11 @@ vehicleButtons.forEach(function(button) {
 
 });
 
-// STEP 6: DISPLAY BOOKING DETAILS ON MAIN PAGE
 
 const bookingSection = document.getElementById("booking-details");
 
 if (bookingSection) {
 
-    // Retrieve saved booking
 
     const savedBooking = localStorage.getItem("rideEaseBooking");
 
@@ -141,14 +134,12 @@ if (bookingSection) {
         const tableContainer = document.getElementById("booking-table-container");
 
 
-        // Create a table
 
         const table = document.createElement("table");
 
         table.className = "booking-table";
 
 
-        // Function to add rows to the table
 
         function addRow(heading, value) {
 
@@ -171,7 +162,6 @@ if (bookingSection) {
         }
 
 
-        // Add booking information
 
         addRow("Vehicle", booking.vehicleName);
 
@@ -190,14 +180,12 @@ if (bookingSection) {
         addRow("Total Amount", "₹" + booking.totalPrice);
 
 
-        // Display the table
 
         tableContainer.appendChild(table);
 
         bookingSection.hidden = false;
 
 
-        // Clear booking button
 
         const clearButton = document.getElementById("clear-booking");
 
